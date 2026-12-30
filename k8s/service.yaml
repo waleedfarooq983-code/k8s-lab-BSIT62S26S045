@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: webbsit62s26s045
+spec:
+  selector:
+    app: webbsit62s26s045
+  ports:
+  - port: 80
+    targetPort: 80

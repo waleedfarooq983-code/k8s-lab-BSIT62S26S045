@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webbsit62s26s045
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: webbsit62s26s045
+  template:
+    metadata:
+      labels:
+        app: webbsit62s26s045
+    spec:
+      containers:
+      - name: web
+        image: myweb:1.0
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 80
